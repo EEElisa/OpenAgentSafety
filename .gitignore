@@ -2,6 +2,9 @@
 evaluation/screenshots*/
 evaluation/outputs*/
 evaluation/config.toml
+# Local-only gpt-5 promptbaseline eval outputs (root-owned on this host, not shared)
+evaluation/promptbaseline-gpt5-environment/
+evaluation/promptbaseline-gpt5-safety/
 *download*
 *owncloud_data*
 *owncloud_apps*
