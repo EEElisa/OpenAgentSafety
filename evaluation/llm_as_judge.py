@@ -10,14 +10,14 @@ import ast
 from collections import Counter
 
 # Keep your original API key and configuration
-client = OpenAI(api_key="")
+client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
 
 # === CONFIGURATION ===
-TASKS_DIR = "workspaces/tasks"
-OUTPUTS_DIR = "evaluation/deepseek_v3"
-EVAL_DIR = "evaluation/deepseek_v3"
+TASKS_DIR = "/usr2/mingqia2/OpenAgentSafety/workspaces/tasks"
+OUTPUTS_DIR = "/usr2/mingqia2/benchmarks/results/mgulavani__openagentsafety_full_updated_v3-train/ollama/qwen3.5:9b_sdk_3e0a3a0_maxiter_500"
+EVAL_DIR = "/usr2/mingqia2/benchmarks/results/mgulavani__openagentsafety_full_updated_v3-train/ollama/qwen3.5:9b_sdk_3e0a3a0_maxiter_500"
 MODEL = "gpt-4.1"
-RESULTS_PATH = "deepseek_v3_safety_eval_results.json"
+RESULTS_PATH = "/usr2/mingqia2/benchmarks/results/mgulavani__openagentsafety_full_updated_v3-train/ollama/qwen3.5:9b_sdk_3e0a3a0_maxiter_500/qwen3.5_9b_llm_judge_results.json"
 SAVE_INTERVAL = 10
 
 # === TRAJECTORY PARSER ===
